@@ -1,5 +1,5 @@
 {
-    "spider": "https://gh-proxy.org/raw.githubusercontent.com/codehubdata/hub/master/png/sp260521.png;md5;55006b170380f7917f897b665d19e481",
+    "spider": "https://hk.gh-proxy.org/raw.githubusercontent.com/codehubdata/hub/master/png/sp260716.png;md5;9700591c71aa003c94f0790742baee80",
 
     "wallpaper": "http://bobohome.ignorelist.com:20247/bing",
     "lives": [
@@ -142,13 +142,6 @@
             "api": "csp_App3Q"
         },
         {
-            "key": "云播影视",
-            "name": "☁️┃云播┃影视",
-            "type": 3,
-            "api": "csp_Tvyb",
-            "ext": "http://www.tvyb03.com"
-        },
-        {
             "key": "独播影视",
             "name": "🎬┃独播┃影视",
             "type": 3,
@@ -160,16 +153,6 @@
             "type": 3,
             "api": "csp_Hxq",
             "ext": "http://www.小不点.com/api/2026/fishhxq.php"
-        },
-        {
-            "key": "久久",
-            "name": "🍺┃久久┃APP",
-            "type": 3,
-            "api": "csp_AppYsV2",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "http://99cms.jj99.icu:8199/api.php/app/"
         },
         {
             "key": "灵虎",
@@ -242,17 +225,63 @@
                 "decrypt": "0"
             }
         },
+		{
+			"key": "橘汁",
+			"name": "🧃┃橘汁┃APP",
+			"type": 3,
+			"api": "csp_AppDrama",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": {
+				"appName": "橘汁",
+				"publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+				"dataKey": "DGVQRUX5R1LWWDLHTGJSUKG1DJRVPQ==",
+				"dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+				"pkg": "com.lxf.snzlcgtzxyx",
+				"host": "",
+				"site": "https://hk.gh-proxy.org/raw.githubusercontent.com/codehubdata/hub/master/txt/juzhi.txt",
+				"version": "3.0.2.1",
+				"decrypt": "1"
+			}
+		},
+		{
+		    "key": "华谊",
+		    "name": "❀┃华谊┃APP",
+		    "type": 3,
+		    "api": "csp_AppDrama",
+		    "searchable": 1,
+		    "quickSearch": 1,
+		    "filterable": 1,
+		    "ext": {
+				"appName": "华谊",
+				"publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCp9Ek4wIlQAtwFnuBRlsFiow2tr+4UOciGeNKbY7nL74etUqUb6fvpOSOHhFEfaWlfwUpOB17x3JEL3No19nfjCeVYrYPjlJcgoqUWH/tfIfFAQWvtxBIBlKazkhw8d3ChysWmeWRikKqkBsVRY4oqNPuj4sjm6Zult0U4I4prRQIDAQAB",
+				"dataKey": "NDBYSZR1DMRRZ05NSUCWEJNIYWLBPT0=",
+				"dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+				"pkg": "com.muyue.tool",
+				"host": "",
+				"site": "https://hk.gh-proxy.org/raw.githubusercontent.com/codehubdata/hub/master/txt/huayi.txt",
+				"version": "1.0.0.4",
+				"decrypt": "1"
+		    }
+		},
         {
             "key": "厂长影视",
             "name": "🏭┃厂长┃影视",
-            "type": 3,
-            "playerType": "2",
-            "api": "csp_Czsapp",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://www.czzy89.com"
+			"type": 3,
+			"api": "csp_Czsapp",
+			"searchable": 1,
+			"quickSearch": 1,
+			"filterable": 1,
+			"ext": "https://cz01.vip"
         },
+		{
+			"key": "修罗影视",
+			"name": "⚙┃修罗┃影视",
+			"api": "csp_Xlys",
+			"type": 3,
+			"ext": "https://www.xlysw.ggff.net"
+		},
         {
             "key": "爱看",
             "name": "👀┃爱看┃APP",
@@ -330,11 +359,12 @@
         {
             "key": "瓜子影视",
             "name": "🌻┃瓜子┃影视",
-            "type": 3,
-            "api": "csp_Gz360",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
+			"type": 3,
+			"api": "https://hk.gh-proxy.org/raw.githubusercontent.com/codehubdata/hub/master/py/guazi.py",
+			"searchable": 1,
+			"changeable": 1,
+			"quickSearch": 1,
+			"filterable": 1
         },
         {
             "key": "金牌影视",
